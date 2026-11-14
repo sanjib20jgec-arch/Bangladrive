@@ -2,6 +2,10 @@ name: Build Android debug APK
 
 on:
   workflow_dispatch:
+  # Temporary branch-only trigger to verify the Android build in GitHub Actions.
+  push:
+    branches:
+      - arena/08fdfb20-bangladrive
 
 permissions:
   contents: read
